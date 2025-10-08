@@ -71,6 +71,14 @@ npx vitest run
 - HTTP / CSV / JSON / SFTP bağlantı türleri desteklenir.
 - İndirilen dosyalar `media/feeds/` altında saklanır ve içerikleri yönetici panelinden önizlenebilir.
 
+## 🤝 Katkıda Bulunma
+
+Katkılarınızı bekliyoruz! Detaylar için [CONTRIBUTING.md](CONTRIBUTING.md) dosyasına göz atın.
+
 ## 📄 Lisans
 
-Bu depo eğitim amaçlı oluşturulmuştur; lisans bilgisi eklemek istiyorsanız `LICENSE` dosyası oluşturabilirsiniz.
+Bu proje MIT lisansı ile lisanslanmıştır. Detaylar için [LICENSE](LICENSE) dosyasına bakın.
+
+## 📧 İletişim
+
+Sorularınız için GitHub Issues kullanabilirsiniz.
