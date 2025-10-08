@@ -1,0 +1,294 @@
+[
+  {
+    "model": "catalog.category",
+    "pk": "decor",
+    "fields": {
+      "label": "Dekorasyon"
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": "tech",
+    "fields": {
+      "label": "Teknoloji"
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": "lifestyle",
+    "fields": {
+      "label": "Yaşam"
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": "fashion",
+    "fields": {
+      "label": "Moda"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 1,
+    "fields": {
+      "name": "Nordik Masa Lambası",
+      "slug": "nordik-masa-lambasi",
+      "short_description": "Doğal meşe ağacından minimal masa lambası.",
+      "description": "Minimalist çizgilerden ilham alan Nordik masa lambası, meşe ağacının sıcak dokusunu zarif kumaş abajur ile buluşturur. Ayarlanabilir başlığı sayesinde çalışma alanınızda ya da okuma köşenizde ideal ışığı oluşturur.",
+      "category": "decor",
+      "price": 1899,
+      "currency": "TRY",
+      "featured": true,
+      "stock": 24,
+    "rating": 4.7,
+      "tags": ["aydınlatma", "minimal", "ahşap"],
+      "created_at": "2024-08-01T10:00:00Z",
+      "updated_at": "2024-08-15T10:00:00Z"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 2,
+    "fields": {
+      "name": "Aurora Akıllı Hoparlör",
+      "slug": "aurora-akilli-hoparlor",
+      "short_description": "360° ses deneyimi sunan akıllı hoparlör.",
+      "description": "Aurora hoparlör, yüksek çözünürlüklü ses sürücüleri ve yapay zekâ destekli asistanı ile evinizdeki tüm akıllı cihazlarla entegre çalışır. Sesli komut desteği, Spotify ve Apple Music entegrasyonu ile günlük yaşamınızı kolaylaştırır.",
+      "category": "tech",
+      "price": 4999,
+      "currency": "TRY",
+      "featured": true,
+      "stock": 12,
+    "rating": 4.8,
+      "tags": ["akıllı", "ses", "home"],
+      "created_at": "2024-09-10T09:30:00Z",
+      "updated_at": "2024-09-18T09:30:00Z"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 3,
+    "fields": {
+      "name": "Lumen Soya Mum Seti",
+      "slug": "lumen-soya-mum-seti",
+      "short_description": "Üç farklı aromaya sahip doğal soya mumu seti.",
+      "description": "El yapımı Lumen soya mumları, bergamot, sandal ve yasemin notalarını nazikçe harmanlayarak huzurlu bir ortam yaratır. %100 doğal içerikleri ile zarif bir hediye seçeneği sunar.",
+      "category": "lifestyle",
+      "price": 799,
+      "currency": "TRY",
+      "featured": false,
+      "stock": 42,
+    "rating": 4.6,
+      "tags": ["aroma", "wellness", "el yapımı"],
+      "created_at": "2024-07-05T08:15:00Z",
+      "updated_at": "2024-07-12T08:15:00Z"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 4,
+    "fields": {
+      "name": "Flow Seramik Vazo",
+      "slug": "flow-seramik-vazo",
+      "short_description": "Organik formda, el yapımı seramik vazo.",
+      "description": "Flow koleksiyonu, kıvrımlı silüetleri ve mat dokusu ile modern bir dekoratif dokunuş sağlar. Her bir parça usta zanaatkârlar tarafından tek tek şekillendirilmiştir.",
+      "category": "decor",
+      "price": 1299,
+      "currency": "TRY",
+      "featured": true,
+      "stock": 18,
+    "rating": 4.9,
+      "tags": ["seramik", "el yapımı", "modern"],
+      "created_at": "2024-06-20T11:45:00Z",
+      "updated_at": "2024-06-28T11:45:00Z"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 5,
+    "fields": {
+      "name": "Stride Minimal Sırt Çantası",
+      "slug": "stride-minimal-sirt-cantasi",
+      "short_description": "Su geçirmez kumaş ve geniş iç hacimli şehir çantası.",
+      "description": "Dayanıklı ve hafif Stride çanta, 15\" laptop bölmesi ve çoklu iç cepleriyle şehir yaşamı için idealdir. Geri dönüştürülmüş malzemeden üretilmiştir.",
+      "category": "fashion",
+      "price": 2299,
+      "currency": "TRY",
+      "featured": false,
+      "stock": 30,
+    "rating": 4.3,
+      "tags": ["minimal", "geri dönüştürülmüş", "şehir"],
+      "created_at": "2024-05-12T14:20:00Z",
+      "updated_at": "2024-05-19T14:20:00Z"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 6,
+    "fields": {
+      "name": "Aura Akıllı Masa Lambası",
+      "slug": "aura-akilli-masa-lambasi",
+      "short_description": "Kablosuz şarj destekli ayarlanabilir masa lambası.",
+      "description": "Dokunmatik kontrol paneli, kademeli parlaklık ayarı ve kablosuz şarj pedi ile çalışma masanızda düzen sağlar. Entegre USB-C çıkışı ekstra cihazlarınızı da şarj eder.",
+      "category": "tech",
+      "price": 2599,
+      "currency": "TRY",
+      "featured": false,
+      "stock": 16,
+    "rating": 4.5,
+      "tags": ["aydınlatma", "akıllı", "premium"],
+      "created_at": "2024-04-08T13:05:00Z",
+      "updated_at": "2024-04-15T13:05:00Z"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 7,
+    "fields": {
+      "name": "Silk Route Şal",
+      "slug": "silk-route-sal",
+      "short_description": "%100 ipekten, sınırlı üretim desenli şal.",
+      "description": "Anadolu motiflerinden ilham alan Silk Route koleksiyonu, doğal boyalarla elde renklendirilmiştir. Yumuşak dokusu ve zarif parlaklığıyla kombinlerinize sofistike bir dokunuş katar.",
+      "category": "fashion",
+      "price": 1599,
+      "currency": "TRY",
+      "featured": false,
+      "stock": 14,
+    "rating": 4.4,
+      "tags": ["ipek", "koleksiyon", "premium"],
+      "created_at": "2024-03-18T16:10:00Z",
+      "updated_at": "2024-03-25T16:10:00Z"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 8,
+    "fields": {
+      "name": "Calm Wave Meditasyon Yastığı",
+      "slug": "calm-wave-meditasyon-yastigi",
+      "short_description": "Ortopedik destekli, nefes alabilen meditasyon minderi.",
+      "description": "Bambu elyafı dolgusu ve pamuk keten kılıfı ile Calm Wave yastığı, uzun süreli oturma seanslarında konfor sunar. Kolay taşınabilir kayış ile birlikte gelir.",
+      "category": "lifestyle",
+      "price": 999,
+      "currency": "TRY",
+      "featured": true,
+      "stock": 37,
+    "rating": 4.2,
+      "tags": ["mindfulness", "konfor", "doğal"],
+      "created_at": "2024-02-22T07:50:00Z",
+      "updated_at": "2024-03-01T07:50:00Z"
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 1,
+    "fields": {
+      "product": 1,
+      "url": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=900&q=80",
+      "position": 0
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 2,
+    "fields": {
+      "product": 1,
+      "url": "https://images.unsplash.com/photo-1505691723518-36a5ac3be353?auto=format&fit=crop&w=900&q=80",
+      "position": 1
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 3,
+    "fields": {
+      "product": 2,
+      "url": "https://images.unsplash.com/photo-1585386959984-a4155224a1ad?auto=format&fit=crop&w=900&q=80",
+      "position": 0
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 4,
+    "fields": {
+      "product": 2,
+      "url": "https://images.unsplash.com/photo-1584254277510-1c2d06213353?auto=format&fit=crop&w=900&q=80",
+      "position": 1
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 5,
+    "fields": {
+      "product": 3,
+      "url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80",
+      "position": 0
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 6,
+    "fields": {
+      "product": 4,
+      "url": "https://images.unsplash.com/photo-1523419409543-0c1df022bdd6?auto=format&fit=crop&w=900&q=80",
+      "position": 0
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 7,
+    "fields": {
+      "product": 5,
+      "url": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80",
+      "position": 0
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 8,
+    "fields": {
+      "product": 6,
+      "url": "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=900&q=80",
+      "position": 0
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 9,
+    "fields": {
+      "product": 7,
+      "url": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80",
+      "position": 0
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 10,
+    "fields": {
+      "product": 8,
+      "url": "https://images.unsplash.com/photo-1602216056096-b4cc3a1c4d94?auto=format&fit=crop&w=900&q=80",
+      "position": 0
+    }
+  },
+  {
+    "model": "catalog.productreview",
+    "pk": 1,
+    "fields": {
+      "product": 1,
+    "author": "Ege Yılmaz",
+    "rating": 5.0,
+      "comment": "Kalitesi beklediğimden daha iyi, salonuma çok yakıştı.",
+      "date": "2024-08-02"
+    }
+  },
+  {
+    "model": "catalog.productreview",
+    "pk": 2,
+    "fields": {
+      "product": 2,
+    "author": "Melisa K.",
+    "rating": 4.0,
+      "comment": "Ses kalitesi harika, tek eksik Türkçe asistan desteği.",
+      "date": "2024-09-16"
+    }
+  }
+]

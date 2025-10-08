@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply min-h-screen bg-surface font-sans antialiased text-emerald-50;
+  background-image: radial-gradient(circle at 20% 20%, rgba(34, 197, 94, 0.28), transparent 55%),
+    radial-gradient(circle at 80% 10%, rgba(16, 185, 129, 0.22), transparent 60%),
+    linear-gradient(160deg, #020617 0%, #052e16 55%, #064e3b 100%);
+  background-attachment: fixed;
+}
+
+a {
+  @apply text-brand-light transition-colors duration-200;
+}
+
+a:hover {
+  color: #22c55e;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(22px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 24px 60px -24px rgba(6, 95, 70, 0.35);
+}
+
+.glass-panel-strong {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(28px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 28px 72px -28px rgba(6, 78, 59, 0.4);
+}
+
+.text-mint-muted {
+  color: rgba(204, 255, 229, 0.78);
+}
+
+.text-mint-soft {
+  color: rgba(226, 255, 238, 0.62);
+}
+
+.text-slate-900,
+.text-slate-800,
+.text-slate-700 {
+  color: #f8fff9 !important;
+}
+
+.text-slate-600,
+.text-slate-500,
+.text-slate-400 {
+  color: rgba(214, 249, 226, 0.82) !important;
+}
+
+.text-slate-300,
+.text-slate-200,
+.text-slate-100 {
+  color: rgba(226, 255, 238, 0.72) !important;
+}
+
+.bg-white {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+.bg-slate-50,
+.bg-slate-100 {
+  background-color: rgba(255, 255, 255, 0.04) !important;
+}
+
+.border-slate-200,
+.border-slate-100 {
+  border-color: rgba(255, 255, 255, 0.18) !important;
+}
+
+.text-slate-900 strong,
+strong.text-slate-900 {
+  color: #86efac !important;
+}

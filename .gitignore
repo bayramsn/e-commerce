@@ -1,0 +1,35 @@
+# Global ignores
+.venv/
+backend/.venv/
+nuxt-ecommerce/.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+.env
+
+# Django assets
+media/
+staticfiles/
+
+# Node/Nuxt
+node_modules/
+.nuxt/
+.output/
+.nitro/
+.cache/
+dist/
+nuxt-ecommerce/.output/
+nuxt-ecommerce/.nuxt/
+nuxt-ecommerce/node_modules/
+nuxt-ecommerce/.cache/
+nuxt-ecommerce/dist/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
